@@ -64,5 +64,5 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
   
 #### Meeting Schedule:
 - Weekly Standup: Monday, 4 PM - Review goals and tasks for the week.
-- Code Review: Friday, 4 PM - Review the week’s code and resolve technical challenges.
+- Code Review: Saturday, 4 PM - Review the week’s code and resolve technical challenges.
 
