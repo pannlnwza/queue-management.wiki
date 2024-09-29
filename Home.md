@@ -1,6 +1,4 @@
-## Queue Management
-
-### Project Documentation
+## Project Documentation
 
 - [[Vision and Scope]]
 - [[User Stories]]
