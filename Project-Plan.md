@@ -63,8 +63,6 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 - Discord: For virtual meetings and screen sharing.
   
 #### Meeting Schedule:
-- **Weekly Standup**: Monday, 10 AM — Review goals, tasks, and blockers for the week.
-- **Mid-week Check-in**: Wednesday, 2 PM — Quick status update and task review.
-- **Code Review Sessions**: Friday, 4 PM — Review the week’s code and resolve technical challenges.
-- **Ad-hoc Meetings**: Held as needed for urgent matters.
+- Weekly Standup: Monday, 4 PM - Review goals and tasks for the week.
+- Code Review: Friday, 4 PM — Review the week’s code and resolve technical challenges.
 
