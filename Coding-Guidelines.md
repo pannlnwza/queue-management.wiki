@@ -1,4 +1,5 @@
 # Coding Guidelines for Queue Management
+These guidelines provide best practices for creating a queue management web application using Django and HTML/CSS. They emphasize code consistency, readability, and maintainability, including adherence to PEP 8, the importance of comments, testing for high coverage, and ensuring security and accessibility. Following these principles will improve collaboration and overall project quality.
 ## General Guidelines
 * Comments: Use comments to explain complex logic or decisions within the code. Aim for clarity and conciseness.
 * Version Control: Use Git for version control and create meaningful commit messages that describe the changes made.
@@ -7,6 +8,7 @@
 
 ## Backend(Django) Guidelines
 * Models
- ** test
+  * To be added
 * Views
+  * To be added
 ## Frontend(HTML/CSS) Guidelines
