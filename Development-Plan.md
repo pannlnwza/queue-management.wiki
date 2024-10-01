@@ -37,7 +37,11 @@ tba
 
 
 ## Milestones
-tba
+| Iteration | Milestone |
+|-----------|-----------|
+|     1     | Basic queue management and participant system working. |
+|           | Users can create and join queues with a unique code. |
+|     2     | Notification system works for both queue creators and participants. |
 
 
 ## Team Communication and Meetings
