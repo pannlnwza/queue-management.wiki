@@ -34,6 +34,14 @@ tba
 |     2     | Notification system works for both queue creators and participants. |
 
 
+## Maintaining & Verifying Product Quality
+
+- Code Reviews: Go through peer reviews before merging into the main branch.
+- Automated Testing: Use GitHub Actions to run unit tests on every pull request.
+- Manual Testing: Test during each iteration to check that features work as intended.
+- Logging: Use Django’s logging framework to log important events for diagnosis.
+
+
 ## Team Communication and Meetings
 - Line: Primary tool for daily communication.
 - Discord: For virtual meetings and screen sharing.
