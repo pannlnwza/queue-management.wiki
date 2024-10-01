@@ -12,7 +12,7 @@ The development will use an iterative process, each lasting one week. Each itera
 ## Project Documents
 
 All project documents will be stored in the GitHub repository's wiki. Including:
-- [[Project Plan]]
+- [[Project Development Plan]]
 - [[Requirements]]
 - [Vision and Scope](https://docs.google.com/document/d/1p616PD76oxQN8ldjamwZGRXBnW58qaF1x_8UL3KRnog/edit)
 - [[Iteration Plans]]
