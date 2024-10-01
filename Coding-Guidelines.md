@@ -7,5 +7,6 @@
 
 ## Backend(Django) Guidelines
 * Models
+ * test
 * Views
 ## Frontend(HTML/CSS) Guidelines
