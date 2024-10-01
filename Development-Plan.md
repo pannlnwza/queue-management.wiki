@@ -8,16 +8,6 @@ The project will produce a web application, Queue Manager, to manage queues for 
 
 The development will use an iterative process, each lasting one week. Each iteration begins on Monday and ends on Sunday.
 
-## Project Documents
-
-All project documents will be stored in the GitHub repository's wiki. Including:
-- [[Development Plan]]
-- [[Requirements]]
-- [Vision and Scope](https://docs.google.com/document/d/1p616PD76oxQN8ldjamwZGRXBnW58qaF1x_8UL3KRnog/edit)
-- [[Iteration Plans]]
-
-
-Tasks for each iteration will be recorded in the GitHub Project, and a Task Board will be created for each iteration to track progress. Issues and defects will be managed through the GitHub Issue Tracker.
 
 ## Workflow
 Each iteration begins on Monday and ends on Sunday. At the start of every iteration, the team reviews the documents to make updates. A goal for the iteration is specified in the Iteration Plan. Major work for the iteration is then defined and recorded in the plan.
