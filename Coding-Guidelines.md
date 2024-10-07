@@ -27,8 +27,8 @@ These guidelines provide best practices for creating a queue management web appl
   ```
 
 ## 3. Logging
-- **Use Django's logging framework.
-- **Log Levels:
+- Use Django's logging framework.
+- **Log Levels**:
   - `DEBUG`: For development details.
   - `INFO`: For successful runtime events (e.g., job completion).
   - `WARNING`: For non-critical issues.
@@ -44,8 +44,8 @@ These guidelines provide best practices for creating a queue management web appl
   ```
 
 ## 4. Error Handling
-- **Global Exception Handling: Use custom middleware to capture and handle exceptions globally.
-- **try-except: Handle exceptions for critical tasks (e.g., database queries, external API calls).
+- **Global Exception Handling **: Use custom middleware to capture and handle exceptions globally.
+- **try-except **: Handle exceptions for critical tasks (e.g., database queries, external API calls).
   ```python
   try:
       # risky operation
@@ -53,10 +53,10 @@ These guidelines provide best practices for creating a queue management web appl
       logger.error(f"Error occurred: {e}")
   ```
 
-- **Meaningful error messages: Always log exceptions with sufficient details.
+- **Meaningful error messages **: Always log exceptions with sufficient details.
 
 ## 5. Testing
-- ** Unit Tests: Write tests for models, views, forms, and serializers.
+- ** Unit Tests **: Write tests for models, views, forms, and serializers.
   ```python
   from django.test import TestCase
   from .models import QueueTask
@@ -67,13 +67,13 @@ These guidelines provide best practices for creating a queue management web appl
           self.assertEqual(task.status, "pending")
   ```
 
-- **Mocking: Use mocking to simulate external services during tests.
-- **Test Coverage:
+- **Mocking**: Use mocking to simulate external services during tests.
+- **Test Coverage**:
   ```bash
   coverage run --source='.' manage.py test
   coverage report
   ```
 
-- **Ensure high test coverage, and run tests on CI server.
+- Ensure high test coverage, and run tests on CI server.
 
 
