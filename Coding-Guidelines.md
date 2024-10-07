@@ -33,12 +33,23 @@ These guidelines provide best practices for creating a queue management web appl
   - `WARNING`: For non-critical issues.
   - `ERROR`: For failed tasks.
   - `CRITICAL`: For severe issues.
+
   ```python
   import logging
   logger = logging.getLogger(__name__)
 
   logger.info('Job completed')
   logger.error('Task failed')
+
+## 4. Error Handling
+- ** Global Exception Handling: Use custom middleware to capture and handle exceptions globally.
+- ** try-except: Handle exceptions for critical tasks (e.g., database queries, external API calls).
+```python
+try:
+    # risky operation
+except SomeException as e:
+    logger.error(f"Error occurred: {e}")
+- ** Meaningful error messages: Always log exceptions with sufficient details.
 
 
 
