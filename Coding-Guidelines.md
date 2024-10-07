@@ -7,8 +7,15 @@ These guidelines provide best practices for creating a queue management web appl
 * Code Coverage: Aim for high code coverage in tests (preferably 80% or above) using tools like coverage to identify untested areas.
 
 ## 1. Django Project Structure
-* Keep the project modular by using apps that serve a specific purpose.
-* Use meaningful app names that reflect their functionality (e.g., `queue_management`, `user_auth`).
+- **Modular apps**: Keep the project modular with apps that serve specific purposes.
+  - Example: `queue_management`, `user_auth`, `notifications`
+- **App structure**:
+  - `models.py`: Define database models.
+  - `views.py`: Handle business logic and HTTP requests.
+  - `urls.py`: URL routing.
+  - `admin.py`: Manage models via Django Admin.
+  - `forms.py`: Form handling and validation.
+  - `serializers.py`: (if using DRF) API serialization.
 ## 2. Database Models
 
 ## 3. Views and APIs
