@@ -24,3 +24,21 @@ These guidelines provide best practices for creating a queue management web appl
 - **Migrations**:
   ```bash
   python manage.py makemigrations
+
+## 3. Logging
+- ** Use Django's logging framework.
+- ** Log Levels:
+  - `DEBUG`: For development details.
+  - `INFO`: For successful runtime events (e.g., job completion).
+  - `WARNING`: For non-critical issues.
+  - `ERROR`: For failed tasks.
+  - `CRITICAL`: For severe issues.
+  ```python
+  import logging
+  logger = logging.getLogger(__name__)
+
+  logger.info('Job completed')
+  logger.error('Task failed')
+
+
+
