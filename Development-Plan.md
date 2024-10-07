@@ -23,7 +23,15 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 - Discord and Line: Communication tool for the team.
 
 ## Timeline
-tba
+| **Week** | **Major Work and Features** |
+| -------- | --------------------------- |
+| **Week 1** | Create basic queue model, implement queue creation and participant joining via unique code. |
+| **Week 2** | Implement user authentication (signup/login) and establish user roles (Queue Creators, Participants). |
+| **Week 3** | Develop queue status display page. Add notifications for participants when their turn is near or ready. |
+| **Week 4** | Implement queue management tools for Queue Creators (adjust queue settings, remove participants, close queue). |
+| **Week 5** | Implement service browsing feature for participants to see available queues. Ensure smooth participant and queue creator interactions. |
+| **Week 6** | Focus on UI/UX improvements. Conduct cross-browser and device compatibility testing, final system testing, and debugging. |
+
 
 
 ## Milestones
@@ -31,7 +39,7 @@ tba
 |-----------|-----------|
 |     1     | Basic queue management and participant system working. |
 |           | Users can create and join queues with a unique code. |
-|     2     | Notification system works for both queue creators and participants. |
+
 
 
 ## Maintaining & Verifying Product Quality
