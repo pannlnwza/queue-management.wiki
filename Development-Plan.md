@@ -26,20 +26,19 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 | **Week** | **Major Work and Features** |
 | -------- | --------------------------- |
 | 1 | Create basic queue model, implement queue creation and participant joining via unique code. |
-| 2 | Implement user authentication (signup/login) and establish user roles (Queue Creators, Participants). |
-| 3 | Develop queue status display page. Add notifications for participants when their turn is near or ready. |
-| 4 | Implement queue management tools for Queue Creators (adjust queue settings, remove participants, close queue). |
-| 5 | Implement service browsing feature for participants to see available queues. Ensure smooth participant and queue creator interactions. |
-| 6 | Focus on UI/UX improvements. Conduct cross-browser and device compatibility testing, final system testing, and debugging. |
+
 
 
 
 ## Milestones
-| Iteration | Milestone |
-|-----------|-----------|
-|     1     | Basic queue management and participant system working. |
-|           | Users can create and join queues with a unique code. |
-
+| **Iteration**  | **Milestone**                                                                                 |
+| -------------- | --------------------------------------------------------------------------------------------- |
+| 1 | Basic queue management system and participant joining with unique codes, including authentication. |
+| 2 | Queue status display and notifications for participants when their turn is near or ready.      |
+| 3 | Queue management tools for Queue Creators (adjust queue settings, remove participants, close queues). |
+| 4 | Authentication system improvements, and user roles refinement (Queue Creators and Participants). |
+| 5 | Service browsing feature for participants to view available queues they can join.              |
+| 6 | Finalizing UI and UX improvements, compatibility fixes, and testing across different browsers and devices. |
 
 
 ## Maintaining & Verifying Product Quality
