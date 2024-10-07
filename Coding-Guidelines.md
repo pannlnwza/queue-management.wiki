@@ -44,8 +44,8 @@ These guidelines provide best practices for creating a queue management web appl
   ```
 
 ## 4. Error Handling
-- **Global Exception Handling **: Use custom middleware to capture and handle exceptions globally.
-- **try-except **: Handle exceptions for critical tasks (e.g., database queries, external API calls).
+- **Global Exception Handling**: Use custom middleware to capture and handle exceptions globally.
+- **try-except**: Handle exceptions for critical tasks (e.g., database queries, external API calls).
   ```python
   try:
       # risky operation
@@ -53,10 +53,10 @@ These guidelines provide best practices for creating a queue management web appl
       logger.error(f"Error occurred: {e}")
   ```
 
-- **Meaningful error messages **: Always log exceptions with sufficient details.
+- **Meaningful error messages**: Always log exceptions with sufficient details.
 
 ## 5. Testing
-- ** Unit Tests **: Write tests for models, views, forms, and serializers.
+- **Unit Tests**: Write tests for models, views, forms, and serializers.
   ```python
   from django.test import TestCase
   from .models import QueueTask
