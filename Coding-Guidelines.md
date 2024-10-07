@@ -6,9 +6,16 @@ These guidelines provide best practices for creating a queue management web appl
 * Code Style: Adhere to [PEP 8](https://www.python.org/dev/peps/pep-0008/) for Python code styling to ensure readability and consistency.
 * Code Coverage: Aim for high code coverage in tests (preferably 80% or above) using tools like coverage to identify untested areas.
 
-## Backend(Django) Guidelines
-* Models
-  * To be added
-* Views
-  * To be added
-## Frontend(HTML/CSS) Guidelines
+## 1. Django Project Structure
+* Keep the project modular by using apps that serve a specific purpose.
+* Use meaningful app names that reflect their functionality (e.g., `queue_management`, `user_auth`).
+## 2. Database Models
+
+## 3. Views and APIs
+## 4 Logging
+## 5. Task Queue Management
+## 6. Error Handling
+## 7. Testing
+## 8. Code Quality and Version Control
+## 9. Dependencies Management
+## 10. Database and Migrations
