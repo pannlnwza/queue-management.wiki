@@ -49,6 +49,7 @@ try:
     # risky operation
 except SomeException as e:
     logger.error(f"Error occurred: {e}")
+
 - ** Meaningful error messages: Always log exceptions with sufficient details.
 
 ## 5. Testing
@@ -61,11 +62,13 @@ class QueueTaskTest(TestCase):
     def test_create_queue_task(self):
         task = QueueTask.objects.create(name="Test Task", status="pending")
         self.assertEqual(task.status, "pending")
+
 - ** Mocking: Use mocking to simulate external services during tests.
 - ** Test Coverage:
 ```bash
 coverage run --source='.' manage.py test
 coverage report
+
 - ** Ensure high test coverage, and run tests on CI server.
 
 
