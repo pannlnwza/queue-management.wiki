@@ -24,6 +24,7 @@ These guidelines provide best practices for creating a queue management web appl
 - **Migrations**:
   ```bash
   python manage.py makemigrations
+  ```
 
 ## 3. Logging
 - **Use Django's logging framework.
@@ -40,6 +41,7 @@ These guidelines provide best practices for creating a queue management web appl
 
   logger.info('Job completed')
   logger.error('Task failed')
+  ```
 
 ## 4. Error Handling
 - **Global Exception Handling: Use custom middleware to capture and handle exceptions globally.
@@ -49,6 +51,7 @@ These guidelines provide best practices for creating a queue management web appl
       # risky operation
   except SomeException as e:
       logger.error(f"Error occurred: {e}")
+  ```
 
 - **Meaningful error messages: Always log exceptions with sufficient details.
 
@@ -62,12 +65,14 @@ These guidelines provide best practices for creating a queue management web appl
       def test_create_queue_task(self):
           task = QueueTask.objects.create(name="Test Task", status="pending")
           self.assertEqual(task.status, "pending")
+  ```
 
 - **Mocking: Use mocking to simulate external services during tests.
 - **Test Coverage:
   ```bash
   coverage run --source='.' manage.py test
   coverage report
+  ```
 
 - **Ensure high test coverage, and run tests on CI server.
 
