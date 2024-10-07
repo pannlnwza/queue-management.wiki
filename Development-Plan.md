@@ -25,12 +25,12 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 ## Timeline
 | **Week** | **Major Work and Features** |
 | -------- | --------------------------- |
-| **Week 1** | Create basic queue model, implement queue creation and participant joining via unique code. |
-| **Week 2** | Implement user authentication (signup/login) and establish user roles (Queue Creators, Participants). |
-| **Week 3** | Develop queue status display page. Add notifications for participants when their turn is near or ready. |
-| **Week 4** | Implement queue management tools for Queue Creators (adjust queue settings, remove participants, close queue). |
-| **Week 5** | Implement service browsing feature for participants to see available queues. Ensure smooth participant and queue creator interactions. |
-| **Week 6** | Focus on UI/UX improvements. Conduct cross-browser and device compatibility testing, final system testing, and debugging. |
+| 1 | Create basic queue model, implement queue creation and participant joining via unique code. |
+| 2 | Implement user authentication (signup/login) and establish user roles (Queue Creators, Participants). |
+| 3 | Develop queue status display page. Add notifications for participants when their turn is near or ready. |
+| 4 | Implement queue management tools for Queue Creators (adjust queue settings, remove participants, close queue). |
+| 5 | Implement service browsing feature for participants to see available queues. Ensure smooth participant and queue creator interactions. |
+| 6 | Focus on UI/UX improvements. Conduct cross-browser and device compatibility testing, final system testing, and debugging. |
 
 
 
