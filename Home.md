@@ -4,6 +4,7 @@
 - [[User Stories]]
 - [[Requirements]]
 - [[Development Plan]]
+- [[Domain Diagram]]
 - [[Coding Guidelines]]
 - Iteration Plans
     - [[Iteration 1 Plan]]
