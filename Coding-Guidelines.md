@@ -16,13 +16,11 @@ These guidelines provide best practices for creating a queue management web appl
   - `admin.py`: Manage models via Django Admin.
   - `forms.py`: Form handling and validation.
   - `serializers.py`: (if using DRF) API serialization.
-## 2. Database Models
 
-## 3. Views and APIs
-## 4 Logging
-## 5. Task Queue Management
-## 6. Error Handling
-## 7. Testing
-## 8. Code Quality and Version Control
-## 9. Dependencies Management
-## 10. Database and Migrations
+## 2. Database Models
+- **Naming conventions**: Use descriptive, clear model names (e.g., `QueueTask`, `UserProfile`).
+- **Field names**: Use `snake_case` for model fields.
+- **Field types**: Choose appropriate field types (e.g., `CharField`, `IntegerField`, `ForeignKey`).
+- **Migrations**:
+  ```bash
+  python manage.py makemigrations
