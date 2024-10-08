@@ -15,7 +15,6 @@ These guidelines provide best practices for creating a queue management web appl
   - `urls.py`: URL routing.
   - `admin.py`: Manage models via Django Admin.
   - `forms.py`: Form handling and validation.
-  - `serializers.py`: (if using DRF) API serialization.
 
 ## 2. Database Models
 - **Naming conventions**: Use descriptive, clear model names (e.g., `QueueTask`, `UserProfile`).
