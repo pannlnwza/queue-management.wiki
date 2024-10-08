@@ -75,4 +75,26 @@ These guidelines provide best practices for creating a queue management web appl
 
 - Ensure high test coverage, and run tests on CI server.
 
+## 6. Docstrings
+- Write a brief and clear description of each class, method, or function. Include the following:
+  - **Purpose**: One line explaining what the function or class does.
+  - **Args**: List arguments with their types and purposes.
+  - **Returns**: State the return type and what is returned.
+  - **Raises**: Mention any exceptions that might be raised.
+- **example code**
+  ```python
+  def add_task(task_queue: list, task: str) -> None:
+      """
+      Add a task to the task queue.
 
+      :param task_queue: A list that holds the tasks to be processed.
+      :param task: A string representing the task to be added to the queue.
+      :raises ValueError: If the task is empty or already in the queue.
+      """
+      if not task:
+          raise ValueError("Task cannot be empty.")
+      if task in task_queue:
+          raise ValueError("Task already exists in the queue.")
+    
+      task_queue.append(task)
+  ```
