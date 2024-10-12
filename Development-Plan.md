@@ -56,7 +56,7 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 | 3 | Queue management tools for Queue Creators (adjust queue settings, remove participants, close queues). |
 | 4 | Authentication system improvements, and user roles refinement (Queue Creators and Participants). |
 | 5 | Service browsing feature for participants to view available queues they can join.              |
-| 6 | Finalizing UI and UX improvements, compatibility fixes, and testing across different browsers and devices. |
+| 6 | Finalizing UI and UX improvements, compatibility fixes, and testing across different browsers. |
 
 
 ## Maintaining & Verifying Product Quality
