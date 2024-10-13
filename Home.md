@@ -6,7 +6,11 @@
 - [[Development Plan]]
 - [[Domain Diagram]]
 - [[Coding Guidelines]]
+- [[Software Class Diagram]]
 
 ## Iteration Plans
 - [[Iteration 1 Plan]]
+
+## Retrospectives
+-
 
