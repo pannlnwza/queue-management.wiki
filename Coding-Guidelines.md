@@ -54,7 +54,7 @@ These guidelines provide best practices for creating a queue management web appl
 - **Meaningful error messages**: Always log exceptions with sufficient details.
 
 ## 5. Testing
-- **Unit Tests**: Write tests for models, views, forms, and serializers.
+- **Unit Tests**: Write tests for models, views, forms.
   ```python
   from django.test import TestCase
   from .models import QueueTask
