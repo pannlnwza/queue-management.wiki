@@ -1,10 +1,9 @@
 # Coding Guidelines for Queue Management
-These guidelines provide best practices for creating a queue management web application using Django and HTML/CSS. They emphasize code consistency, readability, and maintainability, including adherence to PEP 8, the importance of comments, testing for high coverage, and ensuring security and accessibility. Following these principles will improve collaboration and overall project quality.
+These guidelines provide best practices for creating a queue management web application using Django and HTML/CSS. They emphasize code consistency, readability, and maintainability, including adherence to PEP 8, the importance of comments,and ensuring security and accessibility. Following these principles will improve collaboration and overall project quality.
 ## General Guidelines
 * Comments: Use comments to explain complex logic or decisions within the code. Aim for clarity and conciseness.
 * Version Control: Use Git for version control and create meaningful commit messages that describe the changes made.
 * Code Style: Adhere to [PEP 8](https://www.python.org/dev/peps/pep-0008/) for Python code styling to ensure readability and consistency.
-* Code Coverage: Aim for high code coverage in tests (preferably 80% or above) using tools like coverage to identify untested areas.
 
 ## 1. Django Project Structure
 - **Modular apps**: Keep the project modular with apps that serve specific purposes.
@@ -67,13 +66,6 @@ These guidelines provide best practices for creating a queue management web appl
   ```
 
 - **Mocking**: Use mocking to simulate external services during tests.
-- **Test Coverage**:
-  ```bash
-  coverage run --source='.' manage.py test
-  coverage report
-  ```
-
-- Ensure high test coverage, and run tests on CI server.
 
 ## 6. Docstrings
 - Write a brief and clear description of each class, method, or function. Include the following:
