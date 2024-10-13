@@ -3,7 +3,7 @@ These guidelines provide best practices for creating a queue management web appl
 ## General Guidelines
 * Comments: Use comments to explain complex logic or decisions within the code. Aim for clarity and conciseness.
 * Version Control: Use Git for version control and create meaningful commit messages that describe the changes made.
-* Code Style: Adhere to [PEP 8](https://www.python.org/dev/peps/pep-0008/) for Python code styling to ensure readability and consistency.
+* Code Style: Use [PEP 8](https://www.python.org/dev/peps/pep-0008/) for Python code styling to ensure readability and consistency.
 
 ## 1. Django Project Structure
 - **Modular apps**: Keep the project modular with apps that serve specific purposes.
