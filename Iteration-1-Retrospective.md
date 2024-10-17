@@ -10,4 +10,4 @@
 Focus on learning and integrating Next.js with Django REST Framework to overcome the limitations found in iteration 1.
 
 ## Team collaboration and communication
-* We should have more communication.
+We should have more communication.
