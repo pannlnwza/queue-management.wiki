@@ -8,4 +8,3 @@
 
 ## Improvement for the next Iterations
 1. Learn and implement polling using JavaScript to check for updates regularly.
-2.
