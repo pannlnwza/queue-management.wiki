@@ -7,4 +7,5 @@
 2. We found limitations with implementing real-time updates using only HTML and CSS.
 
 ## Improvement for the next Iterations
-1. Learn and implement polling using JavaScript to check for updates regularly,
+1. Learn and implement polling using JavaScript to check for updates regularly.
+2.
