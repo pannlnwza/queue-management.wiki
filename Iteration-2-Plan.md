@@ -4,10 +4,9 @@ Enhance the queue management system by adding a page for managing queues, notify
 
 ## Milestones
 1. Create the `Your Queues` page.
-2. Add notifications for participants when their turn is coming up.
-3. Allow Queue Creators to close queues.
-4. Make templates for the Edit Queue page and the Manage Your Queues page.
-5. Create a dashboard page for regular queues.
+2. Allow Queue Creators to close queues.
+3. Make templates for the Edit Queue page and the Manage Your Queues page.
+4. Create a dashboard page for regular queues.
 
 ## Features to Implement
 1. Build the `Your Queues` page that shows all the queues created by the user and includes options to edit those queues.
