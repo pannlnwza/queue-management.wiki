@@ -31,10 +31,14 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 |          | Allow participants to join queues using unique codes.          |
 | 2   | Implement queue status display for participants.               |
 |          | Set up participant positions in the queue.                     |
-|          | Add basic notifications for participants when their turn is near. |
+|           | Build the Your Queues page to show all queues created by the user and include options to edit them.|
+|           | Allow Queue Creators to close their queues. |
+|          |  Create an Edit Queue page pre-filled with current queue information.|
+|          | Add a dashboard page for general type queues. |
 | 3   | Implement queue management tools (adjust settings).            |
 |          | Add functionality to remove participants from queues.          |
-|          | Allow Queue Creators to close queues when needed.              |
+|          | Add notifications for participants when their turn is near. |
+|          | Allow Queue Creators to notify participants.              |
 | 4   | Add fixed queue templates for creator to choose.  |
 |          | Improve user roles for Queue Creators and Participants.        |
 |          | Add user profile settings for Queue Creators.                  |
