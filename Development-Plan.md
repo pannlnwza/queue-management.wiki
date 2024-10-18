@@ -44,7 +44,7 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 |          | Add user profile settings for Queue Creators.                  |
 | 5   | Implement service browsing for participants to view available queues. |
 |          | Allow participants to search and filter queues.                |
-| 6   | Conduct UI/UX improvements for both mobile and desktop.        |
+| 6   | Conduct UI/UX improvements.        |
 |          | Fix compatibility issues across different browsers and devices.|
 |          | Finalize testing and debugging of the entire system.           |
 
