@@ -56,7 +56,10 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 | **Iteration**  | **Milestone**                                                                                 |
 | -------------- | --------------------------------------------------------------------------------------------- |
 | 1 | Basic queue management system and participant joining with unique codes, including authentication. |
-| 2 | Queue status display and notifications for participants when their turn is near or ready.      |
+| 2 | Your Queues page for managing queues.      |
+|   | Edit Queue page for modifying queue details. |
+|   | Queue closure functionality.|
+|   | Dashboard page for general queue information.|
 | 3 | Queue management tools for Queue Creators (adjust queue settings, remove participants, close queues). |
 | 4 | Authentication system improvements, and user roles refinement (Queue Creators and Participants). |
 | 5 | Service browsing feature for participants to view available queues they can join.              |
