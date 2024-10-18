@@ -6,3 +6,5 @@
 1. We didn't clearly divide front-end and back-end work.
 2. We found limitations with implementing real-time updates using only HTML and CSS.
 
+## Improvement for the next iteration
+1. 
