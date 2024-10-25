@@ -17,8 +17,9 @@ The goal for this iteration is to enhance the functionality of the queue managem
 
 
 ## Acceptance Criteria
-1. The index page displays the estimated wait time for each queue.
+1. The index page displays the estimated wait time for each queue based on real-time data.
 2. Users and Queue Creators can see the updated status (Normal, Busy, Very Busy, Full).
-3. Queue Creators can set a capacity when creating a new queue.
+3. Queue Creators can set a capacity when creating a new queue, and participants cannot join a queue once it is full, with a message displayed indicating that the queue is at capacity.
 4. Attempts to join a full queue result in a message showing that the queue is full.
-5. Queue Creators can send messages(not chatting) or updates to notify participants.
+5. Queue Creators can send updates (not live chatting) to participants through the dashboard.
+6. Notifications are sent to participants when they are nearing their turn in the queue.
