@@ -1,7 +1,7 @@
 ## What went well
 1. No overlapping tasks.
 
-## What didn’t go well
+## What went wrong
 1. Some feature is not discussed clearly making it harder to implement.
 
 ## Improvement for the next Iterations
