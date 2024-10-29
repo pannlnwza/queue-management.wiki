@@ -1,12 +1,27 @@
-| **User Story**                                         | **Acceptance Criteria**                                                                                                                                               |
-|--------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. **As a customer**: I want to join the queue for a table so that I can wait for my turn. | Given I am on the queue management page, when I select a queue and press the "Join Queue" button, then I should see a confirmation message and my position in the queue. |
-| 2. **As a customer**: I want to receive updates about my queue status so that I know when it's my turn.             | Given I have joined a queue, when my position changes, then I should receive a notification with my new position and an estimated wait time.                              |
-| 3. **As a customer**: I want to leave the queue if I change my mind, so I won’t have to wait unnecessarily.       | Given I am in the queue, when I press the "Leave Queue" button, then I should see a confirmation message and be removed from the queue.                                   |
-| 4. **As a queue creator**: I want to view the current queue status so that I can manage the flow of people. | Given I am logged into the admin dashboard, when I navigate to the queue management section, then I should see the number of people currently in the queue and their details. |
-| 5. **As a queue creator**: I want to set a maximum queue limit to manage how many people can wait at a time. | Given I am in the settings section, when I set a maximum limit for the queue and save the changes, then the system should enforce this limit for new participants.           |
-| 6. **As a queue manager**: I want to mark people as served so that the queue can be updated accordingly.          | Given I am viewing the queue, when I select a person and click the "Mark as Served" button, then the person should be removed from the queue, and their status should be updated. |
-| 7. **As a queue manager**: I want to see the average wait time for people in the queue so that I can provide better estimates. | Given I am on the queue management page, when I view the statistics section, then I should see the average wait time based on the current queue length. |
-| 8. **As a customer**: I want to know the estimated wait time before joining the queue so that I can decide whether to wait. | Given I am on the queue page, when I look at the estimated wait time displayed, then it should reflect the current queue length and average wait time.       |
-| 9. **As a queue creator**: I want to access reports on wait times to improve queue management. | Given I am logged into the admin panel, when I navigate to the reports section, then I should see data on average wait times and peak hours for the queue.               |
-| 10. **As a customer**: I want to receive reminders about my queue status if I am waiting too long, so I don't miss my turn. | Given I am in the queue, when my wait exceeds a set threshold, then I should receive a reminder notification about my status and expected wait time.                    |
+## Roles
+
+### 1. **Customer**
+   A person who uses the application to stay informed about their queue position, estimated wait time, and other related information.
+
+### 2. **Queue Manager**
+   A business owner who uses the application to streamline queue management for their business.
+
+***
+## **Customer User Story**
+| **User Story: Customer**                                         | **Acceptance Criteria** |
+|------------------------------------------------------------------|-------------------------|
+| 1. I want to get service from the application with out needing to signup or login.                                                                | I don't have to do any registration when getting serviced.                        |
+| 2. I want to join the queue and get notifications/queue information on my phone.| I need to scan the QR code provided by the **Queue Manager** to join the queue and gets redirected to queue status page. |
+| 3. I want to leave the queue anytime and anywhere.| I can leave the queue immediately when I wanted to. |.
+
+
+***
+
+## **Queue Manager User Story**
+| **User Story: Queue Manager**                                    | **Acceptance Criteria** |
+|------------------------------------------------------------------|-------------------------|
+| 1. I want to use the queue management app.                       | I need to signup via google authentication or register normally through the signup page.                        |
+| 2. I want to create a queue.                     | When redirected to queue creation page via a button. I need to enter the queue information such as, name, description, category and queue capacity.                        |
+| 3. I can manage my queue |                                     |
+
+                                                                                                                                    
