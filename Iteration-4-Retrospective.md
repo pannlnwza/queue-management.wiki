@@ -3,7 +3,7 @@
 2. There were minimal conflicts within the workflow, ensuring smooth collaboration.
 
 ## What Went Wrong
-1. Some tasks remain unfinished due to a significant project overhaul.
+1. A few features remain unfinished due to the time limit and the need for review. These will need to be prioritized in the next iteration to prevent delays in future work.
 
 ## Improvements for Future Iterations
 1. Increase our productivity and commitment to completing tasks.
