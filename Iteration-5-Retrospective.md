@@ -3,7 +3,7 @@
 2. We successfully add a queue location feature.
 
 ## What Went Wrong
-1. Sometimes the map on the queue creation page may not load.
+1. Sometimes the map on the queue creation page may not load or take a long time to load.
 
 ## Improvements for Future Iterations
 1. We need to ensure that the map loads and can load quickly.
