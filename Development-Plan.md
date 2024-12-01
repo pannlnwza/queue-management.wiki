@@ -13,7 +13,7 @@ The development will use an iterative process, each lasting one week. Each itera
 Each iteration begins on Monday and ends on Sunday. At the start of every iteration, the team reviews the documents to make updates. A goal for the iteration is specified in the Iteration Plan. Major work for the iteration is then defined and recorded in the plan.
 #### Meeting Schedule:
 - Weekly Standup: Monday, 4 PM - Review goals and tasks for the week.
-- Code Review: Saturday, 4 PM - Review the week’s code and resolve technical challenges.
+- Retrospectives: Saturday, 4 PM - .
 
 ## Technology and Tools
 
