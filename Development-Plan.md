@@ -68,12 +68,11 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 
 ## Maintaining & Verifying Product Quality
 
-- Code Reviews: Go through peer reviews before merging into the main branch.
 - Automated Testing: Use GitHub Actions to run unit tests on every pull request.
 - Logging: Use Django’s logging framework to log important events for diagnosis.
 
 
 ## Team Communication and Meetings
-- Line: Primary tool for daily communication.
-- Discord: For virtual meetings and screen sharing.
+- Line: 
+- Discord: Primary tool for daily communication, virtual meetings, and screen sharing.
   
