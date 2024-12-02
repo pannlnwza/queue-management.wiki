@@ -4,7 +4,7 @@
 
 ## Final Software Class Diagram
 ![queue_final](https://github.com/user-attachments/assets/9eeba821-8b0b-47aa-ac17-ada03a21cbb9)
-- `UserProfile`: Adds additional user-specific details to the `User` model. Each `UserProfile` is uniquely associated with a `User` through a one-to-one relationship.  
+- `UserProfile`: Adds additional user-specific details.
 - `Queue`: Represents a queue created by a user. While each queue is owned by a single user, a user can manage multiple queues.  
 - `QueueLineLength`: Tracks the number of people in a queue at a specific time.  
 - `RestaurantQueue`: Represents queues specifically for restaurants.  
