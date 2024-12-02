@@ -19,3 +19,9 @@
 - `Counter`: Represents resources specific to bank queues.  
 - `Doctor`: Represents resources specific to hospital queues.  
 - `Notification`: Represents notifications sent to users about queues they have joined.  
+- `CategoryHandlerFactory`: Provides handler objects for different queue categories. Caches handlers for efficient reuse.  
+- `CategoryHandler`: Abstract base class defining the interface for all queue handlers. Includes methods for queue creation, participant management, resource assignment, and more.  
+- `GeneralQueueHandler`: Handles queues in the general category. Manages basic queue operations such as creating queues, participants, and updating participant data.  
+- `RestaurantQueueHandler`: Manages restaurant-specific queues. Includes operations for table assignment, party size handling, and service type management.  
+- `BankQueueHandler`: Handles queues in the banking domain. Supports customer categorization, service type assignment, and counter management.  
+- `HospitalQueueHandler`: Manages hospital-specific queues. Includes support for medical field prioritization, doctor assignment, and patient priority levels.  
