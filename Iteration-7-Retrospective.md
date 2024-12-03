@@ -11,6 +11,7 @@
 1. Investigate and resolve the mismatch in the redirect URI to ensure that both the deployed environment and Google OAuth configuration use `https` consistently for the authentication process.
 2. Continue addressing any bugs found during deployment and implement thorough testing to ensure system stability before final release.
 
+---
 
 ## Post-Iteration 7: Fix for OAuth Mismatch Protocol Issue
 
