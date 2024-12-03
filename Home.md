@@ -5,8 +5,9 @@
 - [[Requirements]]
 - [[Development Plan]]
 - [[Domain Diagram]]
-- [[Coding Guidelines]]
 - [[Software Class Diagram]]
+- [[Coding Guidelines]]
+
 
 ## Iteration Plans
 - [[Iteration 1 Plan]]
