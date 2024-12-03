@@ -10,3 +10,15 @@
 ## Next Steps
 1. Investigate and resolve the mismatch in the redirect URI to ensure that both the deployed environment and Google OAuth configuration use `https` consistently for the authentication process.
 2. Continue addressing any bugs found during deployment and implement thorough testing to ensure system stability before final release.
+
+
+## Post-Iteration 7: Fix for OAuth Mismatch Protocol Issue
+
+After iteration 7, we encountered an issue where the Google OAuth redirect URI was using `http` instead of `https`, causing the authentication process to fail. To resolve this issue:
+
+
+**Set the protocol in `settings.py`**:
+   Add the following line to force `https` for all URLs:
+   ```python
+   ACCOUNT_DEFAULT_HTTP_PROTOCOL = 'https'
+   ```
