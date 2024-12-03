@@ -13,6 +13,7 @@
 
 ## Demo Feedback
 
-```
-During the demo, it was noted that the participant interface was difficult to use because they had to log in just to view their status, which was deemed unnecessary. Based on this feedback, we have decided to remove the login requirement for participants, making it easier for them to access the system without the need to authenticate.
-```
+> During the demo, it was noted that the participant interface was difficult to use.  
+> Because they had to log in just to view their status, which was unnecessary.  
+> Based on this feedback, we have decided to remove the login requirement for participants,  
+> making it easier for them to access the system without the need to authenticate.
