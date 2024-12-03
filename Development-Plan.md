@@ -25,45 +25,30 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 ## Timeline
 | **Week** | **Major Work and Features**                                    |
 |----------|---------------------------------------------------------------|
-| 1   | Set up authentication system (login, signup).                  |
-|          | Create the queue model with unique code generation.            |
-|          | Implement queue creation by Queue Creators.                    |
-|          | Allow participants to join queues using unique codes.          |
-| 2   | Implement queue status display for participants.               |
-|          | Set up participant positions in the queue.                     |
-|           | Build the Your Queues page to show all queues created by the user and include options to edit them.|
-|           | Allow Queue Creators to close their queues. |
-|          |  Create an Edit Queue page pre-filled with current queue information.|
-|          | Add a dashboard page for general type queues. |
-| 3   | Implement queue management tools (adjust settings).            |
-|          | Add functionality to remove participants from queues.          |
-|          | Add notifications for participants when their turn is near. |
-|          | Allow Queue Creators to notify participants.              |
-| 4   | Add fixed queue templates for creator to choose.  |
-|          | Improve user roles for Queue Creators and Participants.        |
-|          | Add user profile settings for Queue Creators.                  |
-| 5   | Implement service browsing for participants to view available queues. |
-|          | Allow participants to search and filter queues.                |
-| 6   | Conduct UI/UX improvements.        |
-|          | Fix compatibility issues across different browsers and devices.|
-|          | Finalize testing and debugging of the entire system.           |
-
-
+| **1**   | Write documentation to track project progress, guidelines, and resources. |
+|      | Set up the Django and project structure to support the queue system. |
+|      | Develop the queue model that includes creating and managing queues with unique identification codes for participants to join. |
+| **2**   | Implement queue joining functionality, allowing participants to join the queue. |
+|      | Allow Queue Creators to edit their created queues, including changing details such as the queue name or description. |
+| **3**   | Create a dashboard to provide Queue Creators an overview of their queues, participant status, and the ability to manage them. |
+|      | Add tools for Queue Creators to modify queue settings, such as changing the queue's status (open/closed). |
+| **4**   | Implement Google OAuth authentication to allow Queue Creators to log in. |
+|      | Implement templates for various types of queues (e.g., restaurant, hospital, etc.), which adjust the queue's structure based on the category. |
+| **5**   | Implement a QR code system that participants can scan to join a queue directly from their mobile device. |
+|      | Build a participant-specific status page that is accessible after scanning the QR code, displaying real-time updates on the queue position and estimated wait time. |
+| **6**   | Develop a system to send email notifications to participants when their turn is approaching or if any changes occur in the queue. |
 
 
 
 ## Milestones
 | **Iteration**  | **Milestone**                                                                                 |
 | -------------- | --------------------------------------------------------------------------------------------- |
-| 1 | Basic queue management system and participant joining with unique codes, including authentication. |
-| 2 | Your Queues page for managing queues.      |
-|   | Edit Queue page for modifying queue details. |
-|   | Queue closure functionality.|
-|   | Dashboard page for general queue information.|
-| 3 | Queue management tools for Queue Creators (adjust queue settings, remove participants, close queues). |
-| 4 | Authentication system improvements, and user roles refinement (Queue Creators and Participants). |
-| 5 | Service browsing feature for participants to view available queues they can join.              |
-| 6 | Finalizing UI and UX improvements, compatibility fixes, and testing across different browsers. |
+| **1** | Set up GitHub Wiki, initialize the Django project, and create a simple queue system with unique participant joining codes. |
+| **2** | Enable participants to join queues and provide Queue Creators the ability to edit their queues. |
+| **3** | Create a dashboard for Queue Creators, including tools to manage queues (edit settings, remove participants, etc.). |
+| **4** | Integrate Google OAuth for secure login and implement different templates based on queue categories (restaurant, hospital, etc.). |
+| **5** | Implement QR code generation for joining queues and build a status page for participants, accessible on mobile after scanning. |
+| **6** | Send email notifications to participants as their turn approaches or when the queue status changes. |
 
 
 ## Maintaining & Verifying Product Quality
