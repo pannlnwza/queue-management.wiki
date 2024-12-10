@@ -7,7 +7,8 @@
 - [[Domain Diagram]]
 - [[Software Class Diagram]]
 - [[Coding Guidelines]]
-- [Final Presentation](https://www.canva.com/design/DAGYH46IfI0/6s-8G7mXwU4AkvFB3txy0A/edit?utm_content=DAGYH46IfI0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Presentation Slide (Canva)](https://www.canva.com/design/DAGYH46IfI0/6s-8G7mXwU4AkvFB3txy0A/edit?utm_content=DAGYH46IfI0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Presentation Slide (Google Slides)](https://docs.google.com/presentation/d/15RmW6ZX3K7D_s41K8mZWB-ypLX0wYjgRd1XhZxiL5N4/edit?usp=sharing)
 
 
 ## Iteration Plans
