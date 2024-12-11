@@ -22,6 +22,7 @@ Each iteration begins on Monday and ends on Sunday. At the start of every iterat
 ## Technology and Tools
 
 - Django: The primary framework for the application.
+- DaisyUI: A Tailwind CSS component library used to simplify and enhance the development and responsive user interfaces.
 - GitHub Wiki: For project documents.
 - GitHub Project: For backlog management, iteration plans, and task boards.
 - Discord and Line: Communication tool for the team.
